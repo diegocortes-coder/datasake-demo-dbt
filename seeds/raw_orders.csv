@@ -1,0 +1,6 @@
+order_id,customer_id,order_date,amount,status
+100,1,2026-01-03,25.00,completed
+101,1,2026-02-11,40.50,completed
+102,2,2026-02-14,12.00,returned
+103,3,2026-03-01,99.99,completed
+104,2,2026-03-09,7.25,completed
